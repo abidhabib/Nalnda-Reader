@@ -12,7 +12,6 @@
 
 # misc
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -22,7 +21,6 @@ yarn-debug.log*
 yarn-error.log*
 
 node_modules
-.env
 coverage
 coverage.json
 typechain
@@ -34,11 +32,6 @@ artifacts
 ## HARDHAT
 # Created by .ignore support plugin (hsz.mobi)
 ### VisualStudioCode template
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
 ### Eclipse template
 
 .metadata
@@ -384,7 +377,6 @@ celerybeat-schedule
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -409,7 +401,6 @@ bin_output
 logs
 
 node_modules
-.env
 coverage
 coverage.json
 typechain
@@ -417,5 +408,8 @@ typechain
 #Hardhat files
 cache
 artifacts
-.vscode/settings.json
 .vercel
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
