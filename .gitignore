@@ -12,7 +12,6 @@
 
 # misc
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -22,7 +21,6 @@ yarn-debug.log*
 yarn-error.log*
 
 node_modules
-.env
 coverage
 coverage.json
 typechain
@@ -379,7 +377,6 @@ celerybeat-schedule
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -404,7 +401,6 @@ bin_output
 logs
 
 node_modules
-.env
 coverage
 coverage.json
 typechain
@@ -416,3 +412,4 @@ artifacts
 temp_auto_push.bat
 temp_interactive_push.bat
 branch_structure.json
+config.bat
